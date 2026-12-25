@@ -8,7 +8,7 @@ import MovieGrid from "../MovieGrid/MovieGrid";
 import  ErrorMessage  from "../ErrorMessage/ErrorMessage";
 import Loader from "../Loader/Loader";
 import MovieModal from "../MovieModal/MovieModal";
-import { fetchMovies } from "../../services/movieServices";
+import { fetchMovies } from "../../services/movieService";
 import type { Movie } from "../../types/movie";
 
 
